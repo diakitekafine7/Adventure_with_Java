@@ -1,0 +1,6 @@
+# Exclut la Javadoc générée et les fichiers fournis des statistiques de langage
+NotreCode/doc/** linguist-generated
+UL2IN002-PROJET/** linguist-vendored
+*.html linguist-generated
+*.js linguist-generated
+*.css linguist-generated
